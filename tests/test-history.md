@@ -1,6 +1,6 @@
 # Test History
 
-Between versions of EPUB3, tests have evolved, been modified, or added, this is a record of the changes between versions. 
+Between versions of EPUB3, tests have evolved, been modified, or added. This is a record of the changes between versions.
 
 ## Active Tests
 
@@ -65,7 +65,7 @@ The following tests are actively in use. Between EPUB 3.3 and 3.4, some tests we
 | [no test] | lay-roll-embedded-images-svg |
 | [no test] | lay-roll-images-in-spine |
 | [no test] | lay-roll-images-mixed |
-| lay-viewport-meta-prop | lay-viewport-meta-prop
+| lay-viewport-meta-prop | lay-viewport-meta-prop |
 | mol-audio | mol-audio |
 | mol-audio-exceeding-clipend | mol-audio-exceeding-clipend |
 | mol-audio-no-clipbegin | mol-audio-no-clipbegin |
@@ -97,7 +97,7 @@ The following tests are actively in use. Between EPUB 3.3 and 3.4, some tests we
 | nav-spine_in-spine-no-list-style | nav-spine_in-spine-no-list-style |
 | nav-spine_not-in-spine | nav-spine_not-in-spine |
 | ocf-font_obfuscation | ocf-font_obfuscation |
-| ocf-font_obfuscation-bis | ocf-font_obfuscation-bis |
+| ocf-font_obfuscation_bis | ocf-font_obfuscation_bis |
 | ocf-metainf-inc | ocf-metainf-inc |
 | ocf-metainf-manifest | ocf-metainf-manifest |
 | ocf-package_arbitrary | ocf-package_arbitrary |
@@ -141,6 +141,7 @@ The following tests are actively in use. Between EPUB 3.3 and 3.4, some tests we
 | pkg-spine-unknown | pkg-spine-unknown |
 | pkg-title-order | pkg-title-order |
 | pkg-unique-id | pkg-unique-id |
+| [no test] | pkg-unique-id_duplicate |
 | pkg-version-backward | pkg-version-backward |
 | pss-support | pss-support |
 | pss-support_ignore-title | pss-support_ignore-title |
@@ -187,9 +188,9 @@ The following tests are actively in use. Between EPUB 3.3 and 3.4, some tests we
 | [no test] | sec-untrusted-consent_network |
 | [no test] | sec-untrusted-consent_scripting |
 
-## Deprecated Tests 
+## Deprecated Tests
 
-The following tests were deprecated after being tested in one or more versions of EPUB 3. 
+The following tests were deprecated after being tested in one or more versions of EPUB 3.
 
 | EPUB 3.3 | EPUB 3.4 |
 | -------- | -------- |

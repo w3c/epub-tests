@@ -10,8 +10,8 @@
     "nextExpectedVersion": "3.5",
     "note": "Canonical IDs use the latest version identifier. The lineage array allows for future versions to append new entries.",
     "statistics": {
-      "total_tests_in_3_4": 177,
-      "new_tests_in_3_4": 27,
+      "total_tests_in_3_4": 179,
+      "new_tests_in_3_4": 28,
       "revised_tests": 18,
       "deprecated_in_3_4": 10,
       "carried_forward_unchanged": 133
@@ -28,8 +28,7 @@
         {
           "version": "3.3",
           "id": "cnt-css-fonts",
-          "status": "original",
-          "revisionNotes": "Content support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -94,8 +93,7 @@
         {
           "version": "3.3",
           "id": "cnt-mathml-support",
-          "status": "original",
-          "revisionNotes": "Content support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -115,8 +113,7 @@
         {
           "version": "3.3",
           "id": "cnt-svg-css",
-          "status": "original",
-          "revisionNotes": "Content support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -136,8 +133,7 @@
         {
           "version": "3.3",
           "id": "cnt-svg-css-inclusion",
-          "status": "original",
-          "revisionNotes": "Content support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -157,8 +153,7 @@
         {
           "version": "3.3",
           "id": "cnt-svg-css-reference",
-          "status": "original",
-          "revisionNotes": "Content support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -178,8 +173,7 @@
         {
           "version": "3.3",
           "id": "cnt-svg-embedded",
-          "status": "original",
-          "revisionNotes": "Content support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -199,8 +193,7 @@
         {
           "version": "3.3",
           "id": "cnt-svg-support",
-          "status": "original",
-          "revisionNotes": "Content support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -220,8 +213,7 @@
         {
           "version": "3.3",
           "id": "cnt-xhtml-support",
-          "status": "original",
-          "revisionNotes": "Content support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -241,8 +233,7 @@
         {
           "version": "3.3",
           "id": "css-epub-hyphens",
-          "status": "original",
-          "revisionNotes": "Css support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -262,8 +253,7 @@
         {
           "version": "3.3",
           "id": "css-epub-line-break",
-          "status": "original",
-          "revisionNotes": "Css support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -283,8 +273,7 @@
         {
           "version": "3.3",
           "id": "css-epub-text-align-last",
-          "status": "original",
-          "revisionNotes": "Css support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -304,8 +293,7 @@
         {
           "version": "3.3",
           "id": "css-epub-text-combine-horizontal",
-          "status": "original",
-          "revisionNotes": "Css support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -325,8 +313,7 @@
         {
           "version": "3.3",
           "id": "css-epub-text-emphasis",
-          "status": "original",
-          "revisionNotes": "Css support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -346,8 +333,7 @@
         {
           "version": "3.3",
           "id": "css-epub-text-orientation",
-          "status": "original",
-          "revisionNotes": "Css support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -367,8 +353,7 @@
         {
           "version": "3.3",
           "id": "css-epub-text-transform",
-          "status": "original",
-          "revisionNotes": "Css support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -388,8 +373,7 @@
         {
           "version": "3.3",
           "id": "css-epub-text-underline-position",
-          "status": "original",
-          "revisionNotes": "Css support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -409,8 +393,7 @@
         {
           "version": "3.3",
           "id": "css-epub-word-break",
-          "status": "original",
-          "revisionNotes": "Css support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -430,8 +413,7 @@
         {
           "version": "3.3",
           "id": "css-epub-writing-mode",
-          "status": "original",
-          "revisionNotes": "Css support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -451,8 +433,7 @@
         {
           "version": "3.3",
           "id": "fxl-orientation_duplication",
-          "status": "original",
-          "revisionNotes": "Layout support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -472,8 +453,7 @@
         {
           "version": "3.3",
           "id": "fxl-page-spread-break",
-          "status": "original",
-          "revisionNotes": "Layout support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -493,8 +473,7 @@
         {
           "version": "3.3",
           "id": "fxl-page-spread-center",
-          "status": "original",
-          "revisionNotes": "Layout support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -514,8 +493,7 @@
         {
           "version": "3.3",
           "id": "fxl-spine-overrides_duplicate",
-          "status": "original",
-          "revisionNotes": "Layout support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -535,8 +513,7 @@
         {
           "version": "3.3",
           "id": "lay-fxl-orientation-default",
-          "status": "original",
-          "revisionNotes": "Layout support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -556,8 +533,7 @@
         {
           "version": "3.3",
           "id": "lay-fxl-orientation-landscape",
-          "status": "original",
-          "revisionNotes": "Layout support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -577,8 +553,7 @@
         {
           "version": "3.3",
           "id": "lay-fxl-spread-auto",
-          "status": "original",
-          "revisionNotes": "Layout support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -598,8 +573,7 @@
         {
           "version": "3.3",
           "id": "lay-fxl-spread-both",
-          "status": "original",
-          "revisionNotes": "Layout support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -619,8 +593,7 @@
         {
           "version": "3.3",
           "id": "lay-fxl-spread-default",
-          "status": "original",
-          "revisionNotes": "Layout support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -640,8 +613,7 @@
         {
           "version": "3.3",
           "id": "lay-fxl-spread-landscape",
-          "status": "original",
-          "revisionNotes": "Layout support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -661,8 +633,7 @@
         {
           "version": "3.3",
           "id": "lay-fxl-svg-icb_multi",
-          "status": "original",
-          "revisionNotes": "Layout support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -682,8 +653,7 @@
         {
           "version": "3.3",
           "id": "lay-page-layout-both",
-          "status": "original",
-          "revisionNotes": "Layout support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -703,8 +673,7 @@
         {
           "version": "3.3",
           "id": "lay-page-layout-both-spread",
-          "status": "original",
-          "revisionNotes": "Layout support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -724,8 +693,7 @@
         {
           "version": "3.3",
           "id": "lay-pkg-flow-paginated",
-          "status": "original",
-          "revisionNotes": "Layout support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -745,8 +713,7 @@
         {
           "version": "3.3",
           "id": "lay-pkg-flow-scrolled-continuous",
-          "status": "original",
-          "revisionNotes": "Layout support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -766,8 +733,7 @@
         {
           "version": "3.3",
           "id": "lay-pkg-flow-scrolled-doc",
-          "status": "original",
-          "revisionNotes": "Layout support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -847,8 +813,7 @@
         {
           "version": "3.3",
           "id": "lay-fxl-layout-default",
-          "status": "original",
-          "revisionNotes": "Layout support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -868,8 +833,7 @@
         {
           "version": "3.3",
           "id": "fxl-layout-duplication",
-          "status": "original",
-          "revisionNotes": "Layout support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -889,8 +853,7 @@
         {
           "version": "3.3",
           "id": "lay-fxl-layout-pre-paginated",
-          "status": "original",
-          "revisionNotes": "Layout support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -910,8 +873,7 @@
         {
           "version": "3.3",
           "id": "lay-fxl-layout-pre-paginated-spreads",
-          "status": "original",
-          "revisionNotes": "Layout support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -931,8 +893,7 @@
         {
           "version": "3.3",
           "id": "lay-fxl-page-spread-combined",
-          "status": "original",
-          "revisionNotes": "Layout support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -952,8 +913,7 @@
         {
           "version": "3.3",
           "id": "lay-fxl-page-spread-left",
-          "status": "original",
-          "revisionNotes": "Layout support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -973,8 +933,7 @@
         {
           "version": "3.3",
           "id": "lay-fxl-page-spread-right",
-          "status": "original",
-          "revisionNotes": "Layout support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -994,8 +953,7 @@
         {
           "version": "3.3",
           "id": "fxl-spine-overrides_behave-as-global",
-          "status": "original",
-          "revisionNotes": "Layout support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -1015,8 +973,7 @@
         {
           "version": "3.3",
           "id": "fxl-spine-overrides_behave-as-global-bis",
-          "status": "original",
-          "revisionNotes": "Layout support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -1096,8 +1053,7 @@
         {
           "version": "3.3",
           "id": "lay-fxl-spread-none",
-          "status": "original",
-          "revisionNotes": "Layout support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -1117,8 +1073,7 @@
         {
           "version": "3.3",
           "id": "lay-fxl-xhtml-icb",
-          "status": "original",
-          "revisionNotes": "Layout support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -1138,8 +1093,7 @@
         {
           "version": "3.3",
           "id": "lay-fxl-xhtml-icb_invalid_meta",
-          "status": "original",
-          "revisionNotes": "Layout support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -1159,8 +1113,7 @@
         {
           "version": "3.3",
           "id": "lay-fxl-xhtml-icb_multi",
-          "status": "original",
-          "revisionNotes": "Layout support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -1180,8 +1133,7 @@
         {
           "version": "3.3",
           "id": "lay-fxl-xhtml-icb_multi_declarations",
-          "status": "original",
-          "revisionNotes": "Layout support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -1201,8 +1153,7 @@
         {
           "version": "3.3",
           "id": "lay-fxl-xhtml-icb_repeated-in-meta",
-          "status": "original",
-          "revisionNotes": "Layout support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -1222,8 +1173,7 @@
         {
           "version": "3.3",
           "id": "lay-fxl-xhtml-icb_units",
-          "status": "original",
-          "revisionNotes": "Layout support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -1243,8 +1193,7 @@
         {
           "version": "3.3",
           "id": "lay-reflow-align-x-center",
-          "status": "original",
-          "revisionNotes": "Layout support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -1264,8 +1213,7 @@
         {
           "version": "3.3",
           "id": "lay-rendition-flow-pre-pag",
-          "status": "original",
-          "revisionNotes": "Layout support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -1345,8 +1293,7 @@
         {
           "version": "3.3",
           "id": "lay-viewport-meta-prop",
-          "status": "original",
-          "revisionNotes": "Layout support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -1366,8 +1313,7 @@
         {
           "version": "3.3",
           "id": "mol-audio",
-          "status": "original",
-          "revisionNotes": "Media Overlays support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -1387,8 +1333,7 @@
         {
           "version": "3.3",
           "id": "mol-audio-exceeding-clipend",
-          "status": "original",
-          "revisionNotes": "Media Overlays support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -1408,8 +1353,7 @@
         {
           "version": "3.3",
           "id": "mol-audio-no-clipbegin",
-          "status": "original",
-          "revisionNotes": "Media Overlays support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -1429,8 +1373,7 @@
         {
           "version": "3.3",
           "id": "mol-audio-no-clipend",
-          "status": "original",
-          "revisionNotes": "Media Overlays support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -1450,8 +1393,7 @@
         {
           "version": "3.3",
           "id": "mol-css",
-          "status": "original",
-          "revisionNotes": "Media Overlays support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -1471,8 +1413,7 @@
         {
           "version": "3.3",
           "id": "mol-ignore",
-          "status": "original",
-          "revisionNotes": "Media Overlays support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -1492,8 +1433,7 @@
         {
           "version": "3.3",
           "id": "mol-navigation",
-          "status": "original",
-          "revisionNotes": "Media Overlays support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -1513,8 +1453,7 @@
         {
           "version": "3.3",
           "id": "mol-support_xhtml",
-          "status": "original",
-          "revisionNotes": "Media Overlays support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -1549,8 +1488,7 @@
         {
           "version": "3.3",
           "id": "mol-support_xhtml-load",
-          "status": "original",
-          "revisionNotes": "Media Overlays support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -1585,8 +1523,7 @@
         {
           "version": "3.3",
           "id": "mol-support_xhtml-load-next",
-          "status": "original",
-          "revisionNotes": "Media Overlays support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -1621,8 +1558,7 @@
         {
           "version": "3.3",
           "id": "mol-timing-synchronization",
-          "status": "original",
-          "revisionNotes": "Media Overlays support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -1642,8 +1578,7 @@
         {
           "version": "3.3",
           "id": "mol-timing-synchronization_fxl",
-          "status": "original",
-          "revisionNotes": "Media Overlays support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -1663,8 +1598,7 @@
         {
           "version": "3.3",
           "id": "mol-timing-synchronization_multiple_audio",
-          "status": "original",
-          "revisionNotes": "Media Overlays support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -1699,8 +1633,7 @@
         {
           "version": "3.3",
           "id": "mol-timing-synchronization_svg",
-          "status": "original",
-          "revisionNotes": "Media Overlays support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -1735,8 +1668,7 @@
         {
           "version": "3.3",
           "id": "mol-tts_multi",
-          "status": "original",
-          "revisionNotes": "Media Overlays support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -1756,8 +1688,7 @@
         {
           "version": "3.3",
           "id": "mol-tts_single",
-          "status": "original",
-          "revisionNotes": "Media Overlays support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -1777,8 +1708,7 @@
         {
           "version": "3.3",
           "id": "nav-access",
-          "status": "original",
-          "revisionNotes": "Navigation support test"
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -1798,8 +1728,7 @@
         {
           "version": "3.3",
           "id": "nav-activation",
-          "status": "original",
-          "revisionNotes": "Navigation support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -1819,8 +1748,7 @@
         {
           "version": "3.3",
           "id": "nav-non-text_img",
-          "status": "original",
-          "revisionNotes": "Navigation support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -1840,8 +1768,7 @@
         {
           "version": "3.3",
           "id": "nav-non-text_img_title",
-          "status": "original",
-          "revisionNotes": "Navigation support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -1861,8 +1788,7 @@
         {
           "version": "3.3",
           "id": "nav-spine_in-spine",
-          "status": "original",
-          "revisionNotes": "Navigation support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -1912,8 +1838,7 @@
         {
           "version": "3.3",
           "id": "nav-spine_in-spine-no-list-style",
-          "status": "original",
-          "revisionNotes": "Navigation support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -1933,8 +1858,7 @@
         {
           "version": "3.3",
           "id": "nav-spine_not-in-spine",
-          "status": "original",
-          "revisionNotes": "Navigation support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -1954,8 +1878,7 @@
         {
           "version": "3.3",
           "id": "ocf-font_obfuscation",
-          "status": "original",
-          "revisionNotes": "Ocf support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -1965,22 +1888,21 @@
         }
       ]
     },
-    "ocf-font_obfuscation-bis": {
+    "ocf-font_obfuscation_bis": {
       "category": "ocf",
       "status": "active",
       "firstIntroduced": "3.3",
       "deprecatedIn": null,
-      "testFolder": "tests/ocf-font_obfuscation-bis",
+      "testFolder": "tests/ocf-font_obfuscation_bis",
       "lineage": [
         {
           "version": "3.3",
-          "id": "ocf-font_obfuscation-bis",
-          "status": "original",
-          "revisionNotes": "Ocf support test"
+          "id": "ocf-font_obfuscation_bis",
+          "status": "original"          
         },
         {
           "version": "3.4",
-          "id": "ocf-font_obfuscation-bis",
+          "id": "ocf-font_obfuscation_bis",
           "status": "carried-forward",
           "revisionNotes": "No changes from EPUB 3.3"
         }
@@ -1996,8 +1918,7 @@
         {
           "version": "3.3",
           "id": "ocf-metainf-inc",
-          "status": "original",
-          "revisionNotes": "Ocf support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -2017,8 +1938,7 @@
         {
           "version": "3.3",
           "id": "ocf-metainf-manifest",
-          "status": "original",
-          "revisionNotes": "Ocf support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -2038,29 +1958,27 @@
         {
           "version": "3.3",
           "id": "ocf-package_arbitrary",
-          "status": "original",
-          "revisionNotes": "Ocf support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
           "id": "ocf-package_arbitrary",
           "status": "carried-forward",
           "revisionNotes": "No changes from EPUB 3.3"
-        }
+    "ocf-font_obfuscation_bis": {
       ]
     },
     "ocf-package_multiple": {
       "category": "ocf",
-      "status": "active",
+      "testFolder": "tests/ocf-font_obfuscation_bis",
       "firstIntroduced": "3.3",
       "deprecatedIn": null,
       "testFolder": "tests/ocf-package_multiple",
-      "lineage": [
+          "id": "ocf-font_obfuscation_bis",
         {
           "version": "3.3",
           "id": "ocf-package_multiple",
-          "status": "original",
-          "revisionNotes": "Ocf support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -2080,8 +1998,7 @@
         {
           "version": "3.3",
           "id": "ocf-url_link-leaking-relative",
-          "status": "original",
-          "revisionNotes": "Ocf support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -2101,8 +2018,7 @@
         {
           "version": "3.3",
           "id": "ocf-url_link-path-absolute",
-          "status": "original",
-          "revisionNotes": "Ocf support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -2122,8 +2038,7 @@
         {
           "version": "3.3",
           "id": "ocf-url_link-relative",
-          "status": "original",
-          "revisionNotes": "Ocf support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -2143,8 +2058,7 @@
         {
           "version": "3.3",
           "id": "ocf-url_manifest",
-          "status": "original",
-          "revisionNotes": "Ocf support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -2164,8 +2078,7 @@
         {
           "version": "3.3",
           "id": "ocf-url_origin",
-          "status": "original",
-          "revisionNotes": "Ocf support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -2185,8 +2098,7 @@
         {
           "version": "3.3",
           "id": "ocf-url_parse-leaking-relative",
-          "status": "original",
-          "revisionNotes": "Ocf support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -2206,8 +2118,7 @@
         {
           "version": "3.3",
           "id": "ocf-url_parse-path-absolute",
-          "status": "original",
-          "revisionNotes": "Ocf support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -2227,8 +2138,7 @@
         {
           "version": "3.3",
           "id": "ocf-url_relative",
-          "status": "original",
-          "revisionNotes": "Ocf support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -2248,8 +2158,7 @@
         {
           "version": "3.3",
           "id": "ocf-zip-comp",
-          "status": "original",
-          "revisionNotes": "Ocf support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -2269,8 +2178,7 @@
         {
           "version": "3.3",
           "id": "ocf-zip-mult",
-          "status": "original",
-          "revisionNotes": "Ocf support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -2290,8 +2198,7 @@
         {
           "version": "3.3",
           "id": "pkg-collections-unknown",
-          "status": "original",
-          "revisionNotes": "Package support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -2311,8 +2218,7 @@
         {
           "version": "3.3",
           "id": "pkg-creator-order",
-          "status": "original",
-          "revisionNotes": "Package support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -2332,8 +2238,7 @@
         {
           "version": "3.3",
           "id": "pkg-dir-auto_root-rtl",
-          "status": "original",
-          "revisionNotes": "Package support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -2353,8 +2258,7 @@
         {
           "version": "3.3",
           "id": "pkg-dir-auto_root-unset",
-          "status": "original",
-          "revisionNotes": "Package support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -2374,8 +2278,7 @@
         {
           "version": "3.3",
           "id": "pkg-dir_but_not_content",
-          "status": "original",
-          "revisionNotes": "Package support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -2395,8 +2298,7 @@
         {
           "version": "3.3",
           "id": "pkg-dir_creator-rtl",
-          "status": "original",
-          "revisionNotes": "Package support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -2416,8 +2318,7 @@
         {
           "version": "3.3",
           "id": "pkg-dir_rtl-root-ltr",
-          "status": "original",
-          "revisionNotes": "Package support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -2437,8 +2338,7 @@
         {
           "version": "3.3",
           "id": "pkg-dir_rtl-root-unset",
-          "status": "original",
-          "revisionNotes": "Package support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -2458,8 +2358,7 @@
         {
           "version": "3.3",
           "id": "pkg-dir_unset-root-rtl",
-          "status": "original",
-          "revisionNotes": "Package support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -2479,8 +2378,7 @@
         {
           "version": "3.3",
           "id": "pkg-dir_unset-root-unset",
-          "status": "original",
-          "revisionNotes": "Package support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -2500,8 +2398,7 @@
         {
           "version": "3.3",
           "id": "pkg-lang_but_not_content",
-          "status": "original",
-          "revisionNotes": "Package support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -2521,8 +2418,7 @@
         {
           "version": "3.3",
           "id": "pkg-linked-records",
-          "status": "original",
-          "revisionNotes": "Package support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -2542,8 +2438,7 @@
         {
           "version": "3.3",
           "id": "pkg-manifest-unknown",
-          "status": "original",
-          "revisionNotes": "Package support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -2563,8 +2458,7 @@
         {
           "version": "3.3",
           "id": "pkg-manifest-unlisted-resource",
-          "status": "original",
-          "revisionNotes": "Package support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -2584,8 +2478,7 @@
         {
           "version": "3.3",
           "id": "pkg-meta-unknown",
-          "status": "original",
-          "revisionNotes": "Package support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -2605,8 +2498,7 @@
         {
           "version": "3.3",
           "id": "pkg-meta-whitespace",
-          "status": "original",
-          "revisionNotes": "Package support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -2626,8 +2518,7 @@
         {
           "version": "3.3",
           "id": "pkg-spine-duplicate-item-hyperlink",
-          "status": "original",
-          "revisionNotes": "Package support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -2647,8 +2538,7 @@
         {
           "version": "3.3",
           "id": "pkg-spine-duplicate-item-rendering",
-          "status": "original",
-          "revisionNotes": "Package support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -2668,8 +2558,7 @@
         {
           "version": "3.3",
           "id": "pkg-spine-duplicate-item-ui",
-          "status": "original",
-          "revisionNotes": "Package support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -2689,8 +2578,7 @@
         {
           "version": "3.3",
           "id": "pkg-spine-nonlinear-activation",
-          "status": "original",
-          "revisionNotes": "Package support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -2710,8 +2598,7 @@
         {
           "version": "3.3",
           "id": "pkg-spine-order",
-          "status": "original",
-          "revisionNotes": "Package support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -2731,8 +2618,7 @@
         {
           "version": "3.3",
           "id": "pkg-spine-order-svg",
-          "status": "original",
-          "revisionNotes": "Package support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -2752,8 +2638,7 @@
         {
           "version": "3.3",
           "id": "pkg-spine-progression-default",
-          "status": "original",
-          "revisionNotes": "Package support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -2773,8 +2658,7 @@
         {
           "version": "3.3",
           "id": "pkg-spine-progression-pre-paginated",
-          "status": "original",
-          "revisionNotes": "Package support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -2794,8 +2678,7 @@
         {
           "version": "3.3",
           "id": "pkg-spine-progression_ltr",
-          "status": "original",
-          "revisionNotes": "Package support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -2815,8 +2698,7 @@
         {
           "version": "3.3",
           "id": "pkg-spine-progression_rtl",
-          "status": "original",
-          "revisionNotes": "Package support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -2836,8 +2718,7 @@
         {
           "version": "3.3",
           "id": "pkg-spine-unknown",
-          "status": "original",
-          "revisionNotes": "Package support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -2857,8 +2738,7 @@
         {
           "version": "3.3",
           "id": "pkg-title-order",
-          "status": "original",
-          "revisionNotes": "Package support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -2878,14 +2758,28 @@
         {
           "version": "3.3",
           "id": "pkg-unique-id",
-          "status": "original",
-          "revisionNotes": "Package support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
           "id": "pkg-unique-id",
           "status": "carried-forward",
           "revisionNotes": "No changes from EPUB 3.3"
+        }
+      ]
+    },
+    "pkg-unique-id_duplicate": {
+      "category": "package",
+      "status": "active",
+      "firstIntroduced": "3.4",
+      "deprecatedIn": null,
+      "testFolder": "tests/pkg-unique-id_duplicate",
+      "lineage": [
+        {
+          "version": "3.4",
+          "id": "pkg-unique-id_duplicate",
+          "status": "original",
+          "revisionNotes": "New test added in EPUB 3.4"
         }
       ]
     },
@@ -2899,8 +2793,7 @@
         {
           "version": "3.3",
           "id": "pkg-version-backward",
-          "status": "original",
-          "revisionNotes": "Package support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -2920,8 +2813,7 @@
         {
           "version": "3.3",
           "id": "pss-support",
-          "status": "original",
-          "revisionNotes": "Package support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -2941,8 +2833,7 @@
         {
           "version": "3.3",
           "id": "pss-support_ignore-title",
-          "status": "original",
-          "revisionNotes": "Package support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -2977,8 +2868,7 @@
         {
           "version": "3.3",
           "id": "pub-cmt-gif",
-          "status": "original",
-          "revisionNotes": "Publications support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -2998,8 +2888,7 @@
         {
           "version": "3.3",
           "id": "pub-cmt-jpeg",
-          "status": "original",
-          "revisionNotes": "Publications support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -3034,8 +2923,7 @@
         {
           "version": "3.3",
           "id": "pub-cmt-mp3",
-          "status": "original",
-          "revisionNotes": "Publications support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -3055,8 +2943,7 @@
         {
           "version": "3.3",
           "id": "pub-cmt-mp4",
-          "status": "original",
-          "revisionNotes": "Publications support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -3076,8 +2963,7 @@
         {
           "version": "3.3",
           "id": "pub-cmt-opus",
-          "status": "original",
-          "revisionNotes": "Publications support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -3097,8 +2983,7 @@
         {
           "version": "3.3",
           "id": "pub-cmt-png",
-          "status": "original",
-          "revisionNotes": "Publications support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -3118,8 +3003,7 @@
         {
           "version": "3.3",
           "id": "pub-cmt-svg",
-          "status": "original",
-          "revisionNotes": "Publications support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -3139,8 +3023,7 @@
         {
           "version": "3.3",
           "id": "pub-cmt-webp",
-          "status": "original",
-          "revisionNotes": "Publications support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -3160,8 +3043,7 @@
         {
           "version": "3.3",
           "id": "pub-data-urls_browsing-context",
-          "status": "original",
-          "revisionNotes": "Publications support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -3181,8 +3063,7 @@
         {
           "version": "3.3",
           "id": "pub-data-urls_top-level-content",
-          "status": "original",
-          "revisionNotes": "Publications support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -3202,8 +3083,7 @@
         {
           "version": "3.3",
           "id": "pub-external-links",
-          "status": "original",
-          "revisionNotes": "Publications support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -3223,8 +3103,7 @@
         {
           "version": "3.3",
           "id": "pub-external-links_consent",
-          "status": "original",
-          "revisionNotes": "Publications support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -3259,8 +3138,7 @@
         {
           "version": "3.3",
           "id": "pub-foreign_bad-fallback",
-          "status": "original",
-          "revisionNotes": "Publications support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -3280,8 +3158,7 @@
         {
           "version": "3.3",
           "id": "pub-foreign_image",
-          "status": "original",
-          "revisionNotes": "Publications support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -3301,8 +3178,7 @@
         {
           "version": "3.3",
           "id": "pub-foreign_json-spine",
-          "status": "original",
-          "revisionNotes": "Publications support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -3322,8 +3198,7 @@
         {
           "version": "3.3",
           "id": "pub-foreign_xml-spine",
-          "status": "original",
-          "revisionNotes": "Publications support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -3343,8 +3218,7 @@
         {
           "version": "3.3",
           "id": "pub-foreign_xml-suffix-spine",
-          "status": "original",
-          "revisionNotes": "Publications support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -3364,8 +3238,7 @@
         {
           "version": "3.3",
           "id": "pub-xml-external-id",
-          "status": "original",
-          "revisionNotes": "Publications support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -3385,8 +3258,7 @@
         {
           "version": "3.3",
           "id": "pub-xml-names",
-          "status": "original",
-          "revisionNotes": "Publications support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -3406,8 +3278,7 @@
         {
           "version": "3.3",
           "id": "pub-xml-non-validating_comment",
-          "status": "original",
-          "revisionNotes": "Publications support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -3427,8 +3298,7 @@
         {
           "version": "3.3",
           "id": "pub-xml-non-validating_unclosed",
-          "status": "original",
-          "revisionNotes": "Publications support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -3448,8 +3318,7 @@
         {
           "version": "3.3",
           "id": "scr-not-support_ccscript-modify-host",
-          "status": "original",
-          "revisionNotes": "Scripting support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -3469,8 +3338,7 @@
         {
           "version": "3.3",
           "id": "scr-not-support_ccscript-modify-size",
-          "status": "original",
-          "revisionNotes": "Scripting support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -3490,8 +3358,7 @@
         {
           "version": "3.3",
           "id": "scr-readingsystem-features",
-          "status": "original",
-          "revisionNotes": "Scripting support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -3511,8 +3378,7 @@
         {
           "version": "3.3",
           "id": "scr-readingsystem-support",
-          "status": "original",
-          "revisionNotes": "Scripting support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -3532,8 +3398,7 @@
         {
           "version": "3.3",
           "id": "scr-readingsystem-support_iframe",
-          "status": "original",
-          "revisionNotes": "Scripting support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -3553,8 +3418,7 @@
         {
           "version": "3.3",
           "id": "scr-readingsystem-support_iframe_svg",
-          "status": "original",
-          "revisionNotes": "Scripting support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -3574,8 +3438,7 @@
         {
           "version": "3.3",
           "id": "scr-readingsystem-support_svg",
-          "status": "original",
-          "revisionNotes": "Scripting support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -3595,8 +3458,7 @@
         {
           "version": "3.3",
           "id": "scr-storage-delete",
-          "status": "original",
-          "revisionNotes": "Scripting support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -3616,8 +3478,7 @@
         {
           "version": "3.3",
           "id": "scr-support",
-          "status": "original",
-          "revisionNotes": "Scripting support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -3637,8 +3498,7 @@
         {
           "version": "3.3",
           "id": "scr-support-fallback",
-          "status": "original",
-          "revisionNotes": "Scripting support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -3658,8 +3518,7 @@
         {
           "version": "3.3",
           "id": "scr-support_iframe",
-          "status": "original",
-          "revisionNotes": "Scripting support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -3679,8 +3538,7 @@
         {
           "version": "3.3",
           "id": "scr-support_origin",
-          "status": "original",
-          "revisionNotes": "Scripting support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -3715,8 +3573,7 @@
         {
           "version": "3.3",
           "id": "scr-support_scrolled-continuous",
-          "status": "original",
-          "revisionNotes": "Scripting support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -3736,8 +3593,7 @@
         {
           "version": "3.3",
           "id": "scr-support_scrolled-doc",
-          "status": "original",
-          "revisionNotes": "Scripting support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
@@ -3757,8 +3613,7 @@
         {
           "version": "3.3",
           "id": "scr-support_svg",
-          "status": "original",
-          "revisionNotes": "Scripting support test"
+          "status": "original"          
         },
         {
           "version": "3.4",
