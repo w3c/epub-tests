@@ -43,6 +43,7 @@ Open the file in any text editor application and fill in the reporting fields:
 - `ref` (optional): A URL that creates a link on the name of the reading system in the implementation report.
 - `tested_by` (optional): Can be `"implementer"` or `"third-party"`, this field is to help track whether the test results were provided by the platform or a third-party tester.
 - `tests`: An object with the list of the test results. Each key is a test's unique identifier (its `dc:identifier`) with a value of `true`, `false`, `"n/a"`, or `null`. Use `true` for a test that passes, `false` for a test that fails, `"n/a"` for a test is not applicable. A test would have a result of `null` if it is not yet performed. If a test is not listed its value is considered to be null. The implementation report will show a value of "?" for null, indicating that the implementation has not run the test.
+- `date` : The date of the publication of the test results, in a `YYYY-MM-DD` format.
 
 Here is an example:
 
@@ -52,6 +53,7 @@ Here is an example:
     "ref"   : "https://www.example.org/acme",
     "variant" : "iOS, v1.0",
     "tested-by": "implementer",
+    "date" : "2026-12-01",
     "tests" : {
         "pub-cmt-gif": true,
         "pub-cmt-jpeg": true,
