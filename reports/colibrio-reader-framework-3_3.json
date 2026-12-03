@@ -1,9 +1,5 @@
 {
     "name": "Colibrio Reader (EPUB 3.3 test report)",
-    "date": "2023-05-25",
-    "tested-by": "third-party",
-    "variant": "Web Platform",
-    "ref": "https://colibrio.com",
     "tests": {
         "pub-data-urls_browsing-context": true,
         "pub-data-urls_top-level-content": true,
@@ -134,7 +130,6 @@
         "ocf-zip-comp": true,
         "ocf-zip-mult": false,
         "ocf-font_obfuscation": true,
-        "ocf-font_obfuscation_bis": true,
         "mol-audio": true,
         "mol-audio-exceeding-clipend": true,
         "mol-audio-no-clipbegin": true,
@@ -156,5 +151,9 @@
         "mol-tts_single": false,
         "pss-support_ignore-title": true,
         "pss-support": true
-    }
+    },
+    "date": "2023-05-25",
+    "tested-by": "third-party",
+    "variant": "Web Platform",
+    "ref": "https://colibrio.com"
 }

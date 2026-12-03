@@ -55,7 +55,7 @@ const originals = [
  * for future setups
  */
 const HISTORY_FILE = "../../history/test-version-mapping.json";
-const INPUT_FILES = "../../epub33/reports/";
+const INPUT_FILES  = "../../epub33/reports/";
 const OUTPUT_FILES = "../../reports/";
 
 const EPUB33_REMARK  = "(EPUB 3.3 test report)";

@@ -1,9 +1,5 @@
 {
     "name": "VitalSource Bookshelf (EPUB 3.3 test report)",
-    "date": "2023-05-25",
-    "tested-by": "third-party",
-    "variant": "iOS",
-    "ref": "https://www.vitalsource.com",
     "tests": {
         "cnt-css-fonts_ot": true,
         "cnt-mathml-support": true,
@@ -69,6 +65,7 @@
         "nav-spine_in-spine-no-list-style": true,
         "nav-spine_in-spine": true,
         "nav-spine_not-in-spine": true,
+        "ocf-font_obfuscation_bis": true,
         "ocf-font_obfuscation": false,
         "ocf-metainf-inc": true,
         "ocf-metainf-manifest": true,
@@ -112,6 +109,7 @@
         "pkg-spine-progression-pre-paginated": false,
         "pkg-spine-unknown": true,
         "pkg-title-order": null,
+        "pkg-unique-id_duplicate": null,
         "pkg-unique-id": null,
         "pkg-version-backward": null,
         "pss-support_ignore-title": null,
@@ -150,5 +148,9 @@
         "scr-support_svg": null,
         "scr-support-fallback": "n/a",
         "scr-support": true
-    }
+    },
+    "date": "2023-05-25",
+    "tested-by": "third-party",
+    "variant": "iOS",
+    "ref": "https://www.vitalsource.com"
 }

@@ -1,9 +1,5 @@
 {
     "name": "Tolino (EPUB 3.3 test report)",
-    "date": "2023-05-25",
-    "tested-by": "third-party",
-    "variant": "Web Reader (Chrome)",
-    "ref": "https://mytolino.com/",
     "tests": {
         "cnt-css-fonts_ot": false,
         "cnt-mathml-support": false,
@@ -77,7 +73,6 @@
         "nav-spine_in-spine-no-list-style": true,
         "nav-spine_not-in-spine": true,
         "ocf-font_obfuscation": false,
-        "ocf-font_obfuscation_bis": true,
         "ocf-metainf-inc": true,
         "ocf-metainf-manifest": true,
         "ocf-package_arbitrary": true,
@@ -164,5 +159,9 @@
         "scr-support_svg": true,
         "sec-untrusted-consent_network": false,
         "sec-untrusted-consent_scripting": false
-    }
+    },
+    "date": "2023-05-25",
+    "tested-by": "third-party",
+    "variant": "Web Reader (Chrome)",
+    "ref": "https://mytolino.com/"
 }

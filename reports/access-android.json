@@ -1,9 +1,5 @@
 {
     "name": "ACCESS/BPS PUBLUS Reader (EPUB 3.3 test report)",
-    "date": "2023-05-25",
-    "tested-by": "third-party",
-    "variant": "Android OS",
-    "ref": "https://www.access-company.com/en/products/ebook/publus-reader/",
     "tests": {
         "cnt-css-fonts_ot": true,
         "cnt-mathml-support": false,
@@ -70,6 +66,7 @@
         "nav-spine_in-spine-no-list-style": true,
         "nav-spine_not-in-spine": true,
         "ocf-font_obfuscation": false,
+        "ocf-font_obfuscation_bis": false,
         "ocf-metainf-inc": true,
         "ocf-metainf-manifest": true,
         "ocf-package_arbitrary": true,
@@ -113,6 +110,7 @@
         "pkg-spine-unknown": true,
         "pkg-title-order": true,
         "pkg-unique-id": null,
+        "pkg-unique-id_duplicate": null,
         "pkg-version-backward": false,
         "pss-support": false,
         "pss-support_ignore-title": true,
@@ -151,5 +149,9 @@
         "scr-support_scrolled-continuous": false,
         "scr-support_scrolled-doc": false,
         "scr-support_svg": false
-    }
+    },
+    "date": "2023-05-25",
+    "tested-by": "third-party",
+    "variant": "Android OS",
+    "ref": "https://www.access-company.com/en/products/ebook/publus-reader/"
 }
