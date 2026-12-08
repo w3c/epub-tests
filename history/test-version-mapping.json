@@ -28,7 +28,7 @@
         {
           "version": "3.3",
           "id": "cnt-css-fonts",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -93,7 +93,7 @@
         {
           "version": "3.3",
           "id": "cnt-mathml-support",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -113,7 +113,7 @@
         {
           "version": "3.3",
           "id": "cnt-svg-css",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -133,7 +133,7 @@
         {
           "version": "3.3",
           "id": "cnt-svg-css-inclusion",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -153,7 +153,7 @@
         {
           "version": "3.3",
           "id": "cnt-svg-css-reference",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -173,7 +173,7 @@
         {
           "version": "3.3",
           "id": "cnt-svg-embedded",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -193,7 +193,7 @@
         {
           "version": "3.3",
           "id": "cnt-svg-support",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -213,7 +213,7 @@
         {
           "version": "3.3",
           "id": "cnt-xhtml-support",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -233,7 +233,7 @@
         {
           "version": "3.3",
           "id": "css-epub-hyphens",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -253,7 +253,7 @@
         {
           "version": "3.3",
           "id": "css-epub-line-break",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -273,7 +273,7 @@
         {
           "version": "3.3",
           "id": "css-epub-text-align-last",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -293,7 +293,7 @@
         {
           "version": "3.3",
           "id": "css-epub-text-combine-horizontal",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -313,7 +313,7 @@
         {
           "version": "3.3",
           "id": "css-epub-text-emphasis",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -333,7 +333,7 @@
         {
           "version": "3.3",
           "id": "css-epub-text-orientation",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -353,7 +353,7 @@
         {
           "version": "3.3",
           "id": "css-epub-text-transform",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -373,7 +373,7 @@
         {
           "version": "3.3",
           "id": "css-epub-text-underline-position",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -393,7 +393,7 @@
         {
           "version": "3.3",
           "id": "css-epub-word-break",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -413,7 +413,7 @@
         {
           "version": "3.3",
           "id": "css-epub-writing-mode",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -433,7 +433,7 @@
         {
           "version": "3.3",
           "id": "fxl-orientation_duplication",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -453,7 +453,7 @@
         {
           "version": "3.3",
           "id": "fxl-page-spread-break",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -473,7 +473,7 @@
         {
           "version": "3.3",
           "id": "fxl-page-spread-center",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -493,7 +493,7 @@
         {
           "version": "3.3",
           "id": "fxl-spine-overrides_duplicate",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -513,7 +513,7 @@
         {
           "version": "3.3",
           "id": "lay-fxl-orientation-default",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -533,7 +533,7 @@
         {
           "version": "3.3",
           "id": "lay-fxl-orientation-landscape",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -553,7 +553,7 @@
         {
           "version": "3.3",
           "id": "lay-fxl-spread-auto",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -573,7 +573,7 @@
         {
           "version": "3.3",
           "id": "lay-fxl-spread-both",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -593,7 +593,7 @@
         {
           "version": "3.3",
           "id": "lay-fxl-spread-default",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -613,7 +613,7 @@
         {
           "version": "3.3",
           "id": "lay-fxl-spread-landscape",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -633,7 +633,7 @@
         {
           "version": "3.3",
           "id": "lay-fxl-svg-icb_multi",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -653,7 +653,7 @@
         {
           "version": "3.3",
           "id": "lay-page-layout-both",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -673,7 +673,7 @@
         {
           "version": "3.3",
           "id": "lay-page-layout-both-spread",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -693,7 +693,7 @@
         {
           "version": "3.3",
           "id": "lay-pkg-flow-paginated",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -713,7 +713,7 @@
         {
           "version": "3.3",
           "id": "lay-pkg-flow-scrolled-continuous",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -733,7 +733,7 @@
         {
           "version": "3.3",
           "id": "lay-pkg-flow-scrolled-doc",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -813,7 +813,7 @@
         {
           "version": "3.3",
           "id": "lay-fxl-layout-default",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -833,7 +833,7 @@
         {
           "version": "3.3",
           "id": "fxl-layout-duplication",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -853,7 +853,7 @@
         {
           "version": "3.3",
           "id": "lay-fxl-layout-pre-paginated",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -873,7 +873,7 @@
         {
           "version": "3.3",
           "id": "lay-fxl-layout-pre-paginated-spreads",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -893,7 +893,7 @@
         {
           "version": "3.3",
           "id": "lay-fxl-page-spread-combined",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -913,7 +913,7 @@
         {
           "version": "3.3",
           "id": "lay-fxl-page-spread-left",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -933,7 +933,7 @@
         {
           "version": "3.3",
           "id": "lay-fxl-page-spread-right",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -953,7 +953,7 @@
         {
           "version": "3.3",
           "id": "fxl-spine-overrides_behave-as-global",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -973,7 +973,7 @@
         {
           "version": "3.3",
           "id": "fxl-spine-overrides_behave-as-global-bis",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -1053,7 +1053,7 @@
         {
           "version": "3.3",
           "id": "lay-fxl-spread-none",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -1073,7 +1073,7 @@
         {
           "version": "3.3",
           "id": "lay-fxl-xhtml-icb",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -1093,7 +1093,7 @@
         {
           "version": "3.3",
           "id": "lay-fxl-xhtml-icb_invalid_meta",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -1113,7 +1113,7 @@
         {
           "version": "3.3",
           "id": "lay-fxl-xhtml-icb_multi",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -1133,7 +1133,7 @@
         {
           "version": "3.3",
           "id": "lay-fxl-xhtml-icb_multi_declarations",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -1153,7 +1153,7 @@
         {
           "version": "3.3",
           "id": "lay-fxl-xhtml-icb_repeated-in-meta",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -1173,7 +1173,7 @@
         {
           "version": "3.3",
           "id": "lay-fxl-xhtml-icb_units",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -1193,7 +1193,7 @@
         {
           "version": "3.3",
           "id": "lay-reflow-align-x-center",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -1213,7 +1213,7 @@
         {
           "version": "3.3",
           "id": "lay-rendition-flow-pre-pag",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -1293,7 +1293,7 @@
         {
           "version": "3.3",
           "id": "lay-viewport-meta-prop",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -1313,7 +1313,7 @@
         {
           "version": "3.3",
           "id": "mol-audio",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -1333,7 +1333,7 @@
         {
           "version": "3.3",
           "id": "mol-audio-exceeding-clipend",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -1353,7 +1353,7 @@
         {
           "version": "3.3",
           "id": "mol-audio-no-clipbegin",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -1373,7 +1373,7 @@
         {
           "version": "3.3",
           "id": "mol-audio-no-clipend",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -1393,7 +1393,7 @@
         {
           "version": "3.3",
           "id": "mol-css",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -1413,7 +1413,7 @@
         {
           "version": "3.3",
           "id": "mol-ignore",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -1433,7 +1433,7 @@
         {
           "version": "3.3",
           "id": "mol-navigation",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -1453,7 +1453,7 @@
         {
           "version": "3.3",
           "id": "mol-support_xhtml",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -1488,7 +1488,7 @@
         {
           "version": "3.3",
           "id": "mol-support_xhtml-load",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -1523,7 +1523,7 @@
         {
           "version": "3.3",
           "id": "mol-support_xhtml-load-next",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -1558,7 +1558,7 @@
         {
           "version": "3.3",
           "id": "mol-timing-synchronization",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -1578,7 +1578,7 @@
         {
           "version": "3.3",
           "id": "mol-timing-synchronization_fxl",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -1598,7 +1598,7 @@
         {
           "version": "3.3",
           "id": "mol-timing-synchronization_multiple_audio",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -1633,7 +1633,7 @@
         {
           "version": "3.3",
           "id": "mol-timing-synchronization_svg",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -1668,7 +1668,7 @@
         {
           "version": "3.3",
           "id": "mol-tts_multi",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -1688,7 +1688,7 @@
         {
           "version": "3.3",
           "id": "mol-tts_single",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -1728,7 +1728,7 @@
         {
           "version": "3.3",
           "id": "nav-activation",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -1748,7 +1748,7 @@
         {
           "version": "3.3",
           "id": "nav-non-text_img",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -1768,7 +1768,7 @@
         {
           "version": "3.3",
           "id": "nav-non-text_img_title",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -1788,7 +1788,7 @@
         {
           "version": "3.3",
           "id": "nav-spine_in-spine",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -1838,7 +1838,7 @@
         {
           "version": "3.3",
           "id": "nav-spine_in-spine-no-list-style",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -1858,7 +1858,7 @@
         {
           "version": "3.3",
           "id": "nav-spine_not-in-spine",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -1878,7 +1878,7 @@
         {
           "version": "3.3",
           "id": "ocf-font_obfuscation",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -1898,7 +1898,7 @@
         {
           "version": "3.3",
           "id": "ocf-font_obfuscation_bis",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -1918,7 +1918,7 @@
         {
           "version": "3.3",
           "id": "ocf-metainf-inc",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -1938,7 +1938,7 @@
         {
           "version": "3.3",
           "id": "ocf-metainf-manifest",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -1958,27 +1958,26 @@
         {
           "version": "3.3",
           "id": "ocf-package_arbitrary",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
           "id": "ocf-package_arbitrary",
           "status": "carried-forward",
           "revisionNotes": "No changes from EPUB 3.3"
-    "ocf-font_obfuscation_bis": {
+        }
       ]
     },
     "ocf-package_multiple": {
       "category": "ocf",
-      "testFolder": "tests/ocf-font_obfuscation_bis",
       "firstIntroduced": "3.3",
       "deprecatedIn": null,
       "testFolder": "tests/ocf-package_multiple",
-          "id": "ocf-font_obfuscation_bis",
+      "lineage" :[
         {
           "version": "3.3",
           "id": "ocf-package_multiple",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -1998,7 +1997,7 @@
         {
           "version": "3.3",
           "id": "ocf-url_link-leaking-relative",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -2018,7 +2017,7 @@
         {
           "version": "3.3",
           "id": "ocf-url_link-path-absolute",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -2038,7 +2037,7 @@
         {
           "version": "3.3",
           "id": "ocf-url_link-relative",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -2058,7 +2057,7 @@
         {
           "version": "3.3",
           "id": "ocf-url_manifest",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -2078,7 +2077,7 @@
         {
           "version": "3.3",
           "id": "ocf-url_origin",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -2098,7 +2097,7 @@
         {
           "version": "3.3",
           "id": "ocf-url_parse-leaking-relative",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -2118,7 +2117,7 @@
         {
           "version": "3.3",
           "id": "ocf-url_parse-path-absolute",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -2138,7 +2137,7 @@
         {
           "version": "3.3",
           "id": "ocf-url_relative",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -2158,7 +2157,7 @@
         {
           "version": "3.3",
           "id": "ocf-zip-comp",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -2178,7 +2177,7 @@
         {
           "version": "3.3",
           "id": "ocf-zip-mult",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -2198,7 +2197,7 @@
         {
           "version": "3.3",
           "id": "pkg-collections-unknown",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -2218,7 +2217,7 @@
         {
           "version": "3.3",
           "id": "pkg-creator-order",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -2238,7 +2237,7 @@
         {
           "version": "3.3",
           "id": "pkg-dir-auto_root-rtl",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -2258,7 +2257,7 @@
         {
           "version": "3.3",
           "id": "pkg-dir-auto_root-unset",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -2278,7 +2277,7 @@
         {
           "version": "3.3",
           "id": "pkg-dir_but_not_content",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -2298,7 +2297,7 @@
         {
           "version": "3.3",
           "id": "pkg-dir_creator-rtl",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -2318,7 +2317,7 @@
         {
           "version": "3.3",
           "id": "pkg-dir_rtl-root-ltr",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -2338,7 +2337,7 @@
         {
           "version": "3.3",
           "id": "pkg-dir_rtl-root-unset",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -2358,7 +2357,7 @@
         {
           "version": "3.3",
           "id": "pkg-dir_unset-root-rtl",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -2378,7 +2377,7 @@
         {
           "version": "3.3",
           "id": "pkg-dir_unset-root-unset",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -2398,7 +2397,7 @@
         {
           "version": "3.3",
           "id": "pkg-lang_but_not_content",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -2418,7 +2417,7 @@
         {
           "version": "3.3",
           "id": "pkg-linked-records",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -2438,7 +2437,7 @@
         {
           "version": "3.3",
           "id": "pkg-manifest-unknown",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -2458,7 +2457,7 @@
         {
           "version": "3.3",
           "id": "pkg-manifest-unlisted-resource",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -2478,7 +2477,7 @@
         {
           "version": "3.3",
           "id": "pkg-meta-unknown",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -2498,7 +2497,7 @@
         {
           "version": "3.3",
           "id": "pkg-meta-whitespace",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -2518,7 +2517,7 @@
         {
           "version": "3.3",
           "id": "pkg-spine-duplicate-item-hyperlink",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -2538,7 +2537,7 @@
         {
           "version": "3.3",
           "id": "pkg-spine-duplicate-item-rendering",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -2558,7 +2557,7 @@
         {
           "version": "3.3",
           "id": "pkg-spine-duplicate-item-ui",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -2578,7 +2577,7 @@
         {
           "version": "3.3",
           "id": "pkg-spine-nonlinear-activation",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -2598,7 +2597,7 @@
         {
           "version": "3.3",
           "id": "pkg-spine-order",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -2618,7 +2617,7 @@
         {
           "version": "3.3",
           "id": "pkg-spine-order-svg",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -2638,7 +2637,7 @@
         {
           "version": "3.3",
           "id": "pkg-spine-progression-default",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -2658,7 +2657,7 @@
         {
           "version": "3.3",
           "id": "pkg-spine-progression-pre-paginated",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -2678,7 +2677,7 @@
         {
           "version": "3.3",
           "id": "pkg-spine-progression_ltr",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -2698,7 +2697,7 @@
         {
           "version": "3.3",
           "id": "pkg-spine-progression_rtl",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -2718,7 +2717,7 @@
         {
           "version": "3.3",
           "id": "pkg-spine-unknown",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -2738,7 +2737,7 @@
         {
           "version": "3.3",
           "id": "pkg-title-order",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -2758,7 +2757,7 @@
         {
           "version": "3.3",
           "id": "pkg-unique-id",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -2793,7 +2792,7 @@
         {
           "version": "3.3",
           "id": "pkg-version-backward",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -2813,7 +2812,7 @@
         {
           "version": "3.3",
           "id": "pss-support",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -2833,7 +2832,7 @@
         {
           "version": "3.3",
           "id": "pss-support_ignore-title",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -2868,7 +2867,7 @@
         {
           "version": "3.3",
           "id": "pub-cmt-gif",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -2888,7 +2887,7 @@
         {
           "version": "3.3",
           "id": "pub-cmt-jpeg",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -2923,7 +2922,7 @@
         {
           "version": "3.3",
           "id": "pub-cmt-mp3",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -2943,7 +2942,7 @@
         {
           "version": "3.3",
           "id": "pub-cmt-mp4",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -2963,7 +2962,7 @@
         {
           "version": "3.3",
           "id": "pub-cmt-opus",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -2983,7 +2982,7 @@
         {
           "version": "3.3",
           "id": "pub-cmt-png",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -3003,7 +3002,7 @@
         {
           "version": "3.3",
           "id": "pub-cmt-svg",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -3023,7 +3022,7 @@
         {
           "version": "3.3",
           "id": "pub-cmt-webp",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -3043,7 +3042,7 @@
         {
           "version": "3.3",
           "id": "pub-data-urls_browsing-context",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -3063,7 +3062,7 @@
         {
           "version": "3.3",
           "id": "pub-data-urls_top-level-content",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -3083,7 +3082,7 @@
         {
           "version": "3.3",
           "id": "pub-external-links",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -3103,7 +3102,7 @@
         {
           "version": "3.3",
           "id": "pub-external-links_consent",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -3138,7 +3137,7 @@
         {
           "version": "3.3",
           "id": "pub-foreign_bad-fallback",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -3158,7 +3157,7 @@
         {
           "version": "3.3",
           "id": "pub-foreign_image",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -3178,7 +3177,7 @@
         {
           "version": "3.3",
           "id": "pub-foreign_json-spine",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -3198,7 +3197,7 @@
         {
           "version": "3.3",
           "id": "pub-foreign_xml-spine",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -3218,7 +3217,7 @@
         {
           "version": "3.3",
           "id": "pub-foreign_xml-suffix-spine",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -3238,7 +3237,7 @@
         {
           "version": "3.3",
           "id": "pub-xml-external-id",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -3258,7 +3257,7 @@
         {
           "version": "3.3",
           "id": "pub-xml-names",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -3278,7 +3277,7 @@
         {
           "version": "3.3",
           "id": "pub-xml-non-validating_comment",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -3298,7 +3297,7 @@
         {
           "version": "3.3",
           "id": "pub-xml-non-validating_unclosed",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -3318,7 +3317,7 @@
         {
           "version": "3.3",
           "id": "scr-not-support_ccscript-modify-host",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -3338,7 +3337,7 @@
         {
           "version": "3.3",
           "id": "scr-not-support_ccscript-modify-size",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -3358,7 +3357,7 @@
         {
           "version": "3.3",
           "id": "scr-readingsystem-features",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -3378,7 +3377,7 @@
         {
           "version": "3.3",
           "id": "scr-readingsystem-support",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -3398,7 +3397,7 @@
         {
           "version": "3.3",
           "id": "scr-readingsystem-support_iframe",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -3418,7 +3417,7 @@
         {
           "version": "3.3",
           "id": "scr-readingsystem-support_iframe_svg",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -3438,7 +3437,7 @@
         {
           "version": "3.3",
           "id": "scr-readingsystem-support_svg",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -3458,7 +3457,7 @@
         {
           "version": "3.3",
           "id": "scr-storage-delete",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -3478,7 +3477,7 @@
         {
           "version": "3.3",
           "id": "scr-support",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -3498,7 +3497,7 @@
         {
           "version": "3.3",
           "id": "scr-support-fallback",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -3518,7 +3517,7 @@
         {
           "version": "3.3",
           "id": "scr-support_iframe",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -3538,7 +3537,7 @@
         {
           "version": "3.3",
           "id": "scr-support_origin",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -3573,7 +3572,7 @@
         {
           "version": "3.3",
           "id": "scr-support_scrolled-continuous",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -3593,7 +3592,7 @@
         {
           "version": "3.3",
           "id": "scr-support_scrolled-doc",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
@@ -3613,7 +3612,7 @@
         {
           "version": "3.3",
           "id": "scr-support_svg",
-          "status": "original"          
+          "status": "original"
         },
         {
           "version": "3.4",
