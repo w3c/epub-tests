@@ -1,5 +1,5 @@
 {
-    "name": "Apple Books (EPUB 3.3 test report)",
+    "name": "Apple Books (EPUB 3.3 test report + new tests)",
     "tests": {
         "cnt-css-fonts_ot": true,
         "cnt-mathml-support": true,
@@ -149,9 +149,27 @@
         "scr-support_scrolled-doc": null,
         "scr-support_svg": true,
         "sec-untrusted-consent_network": true,
-        "sec-untrusted-consent_scripting": true
+        "sec-untrusted-consent_scripting": true,
+        "pub-cmt-avif": true,
+        "pub-cmt-jxl": true,
+        "lay-roll-embedded-images": false,
+        "lay-roll-embedded-images-svg": false,
+        "lay-roll-images-in-spine": false,
+        "lay-roll-images-mixed": false,
+        "cnt-css-fonts_woff": true,
+        "cnt-css-fonts_woff2": true,
+        "nav-spine_in-spine-hidden-toc-css": true,
+        "nav-spine_in-spine-hidden-toc-html": true,
+        "lay-pp-embedded-images": true,
+        "lay-pp-embedded-images-svg": true,
+        "lay-pp-images-in-spine": true,
+        "lay-pp-images-mixed": true,
+        "lay-pp-spine-overrides_image-only-pp": false,
+        "lay-pp-spine-overrides_image-only-reflow": true,
+        "lay-pp-spine-overrides_image-spine-pp": false,
+        "lay-pp-spine-overrides_image-spine-reflow": false
     },
-    "date": "2023-05-25",
+    "date": "2023-12-08",
     "tested-by": "third-party",
     "variant": "iOS",
     "ref": "https://www.apple.com/apple-books/"
