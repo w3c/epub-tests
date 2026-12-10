@@ -16,7 +16,7 @@
     <link rel="dcterms:rightsHolder" href="https://www.w3.org"/>
     <meta property="belongs-to-collection">must</meta>
     <meta property="dcterms:isReferencedBy">https://www.w3.org/TR/epub-rs/#confreq-rs-file-urls</meta>
-    <meta property="dcterms:modified">2023-03-03T00:00:00Z</meta>
+    <meta property="dcterms:modified">2026-12-10T00:00:00Z</meta>
   </metadata>
   <manifest>
     <item id="content_001" properties="remote-resources" href="content_001.xhtml" media-type="application/xhtml+xml"/>
