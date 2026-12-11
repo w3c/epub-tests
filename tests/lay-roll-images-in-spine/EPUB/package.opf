@@ -11,7 +11,7 @@
         <dc:identifier id="pub-id">lay-roll-images-in-spine</dc:identifier>
         <dc:language>en</dc:language>
         <dc:publisher>W3C</dc:publisher>
-        <dc:title>ay-roll-images-in-spine</dc:title>
+        <dc:title>lay-roll-images-in-spine</dc:title>
         <link rel="dcterms:rights" href="https://www.w3.org/Consortium/Legal/2015/copyright-software-and-document"/>
         <link rel="dcterms:rightsHolder" href="https://www.w3.org"/>
         <meta property="dcterms:isReferencedBy">https://www.w3.org/TR/epub-rs/#confreq-rs-epub3-fxl</meta>
