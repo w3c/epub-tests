@@ -15,9 +15,9 @@
     <meta property="belongs-to-collection">should</meta>
     <meta property="dcterms:isReferencedBy">https://www.w3.org/TR/epub/#paginated</meta>
     <meta property="dcterms:isReferencedBy">https://www.w3.org/TR/epub-rs/#paginated</meta>
-    <meta property="dcterms:modified">2026-12-07T00:00:00Z</meta>
     <meta property="rendition:flow">paginated</meta>
-    <meta property="belongs-to-collection">may</meta>
+    <meta property="dcterms:modified">2026-12-11T00:00:00Z</meta>
+    <meta property="belongs-to-collection">deprecated</meta>
   </metadata>
   <manifest>
     <item href="nav.xhtml" id="nav" media-type="application/xhtml+xml" properties="nav"/>

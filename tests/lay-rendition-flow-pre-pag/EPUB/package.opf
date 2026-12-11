@@ -12,11 +12,12 @@
     <link rel="dcterms:rights" href="https://www.w3.org/Consortium/Legal/2015/copyright-software-and-document"/>
     <link rel="dcterms:rightsHolder" href="https://www.w3.org"/>
     <meta property="dcterms:isReferencedBy">https://www.w3.org/TR/epub-rs/#flow-pre-pag</meta>
-    <meta property="dcterms:modified">2026-12-07T00:00:00Z</meta>
     <meta property="rendition:flow">scrolled-continuous</meta>
-    <meta property="belongs-to-collection">may</meta>
+    <meta property="dcterms:modified">2026-12-11T00:00:00Z</meta>
+    <meta property="belongs-to-collection">deprecated</meta>
   </metadata>
   <manifest>
+    <item id="stix-font" href="fonts/STIXTwoText-Regular.otf" media-type="font/otf"/>
     <item id="content_001" href="content_001.xhtml" media-type="application/xhtml+xml"/>
     <item id="content_002" href="content_002.xhtml" media-type="application/xhtml+xml"/>
     <item id="content_003" href="content_003.xhtml" media-type="application/xhtml+xml"/>
