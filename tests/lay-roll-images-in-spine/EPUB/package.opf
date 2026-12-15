@@ -11,13 +11,13 @@
         <dc:identifier id="pub-id">lay-roll-images-in-spine</dc:identifier>
         <dc:language>en</dc:language>
         <dc:publisher>W3C</dc:publisher>
-        <dc:title>A Apple Pie — images in the spine in roll</dc:title>
+        <dc:title>lay-roll-images-in-spine</dc:title>
         <link rel="dcterms:rights" href="https://www.w3.org/Consortium/Legal/2015/copyright-software-and-document"/>
         <link rel="dcterms:rightsHolder" href="https://www.w3.org"/>
         <meta property="dcterms:isReferencedBy">https://www.w3.org/TR/epub-rs/#confreq-rs-epub3-fxl</meta>
         <meta property="dcterms:isReferencedBy">https://www.w3.org/TR/epub-rs/#sec-roll-layouts</meta>
         <meta property="dcterms:isReferencedBy">https://www.w3.org/TR/epub-rs/#confreq-rs-pkg-manifest-fallback</meta>
-        <meta property="dcterms:modified">2026-01-15T00:00:00Z</meta>
+        <meta property="dcterms:modified">2026-12-11T00:00:00Z</meta>
         <meta property="rendition:layout">roll</meta>
         <!-- <meta property="rendition:spread">none</meta> -->
     </metadata>
@@ -40,7 +40,7 @@
         <item id="G_image" fallback="G_html" media-type="image/png" href="images/G.png" />
         <item id="H_image" fallback="H_html" media-type="image/png" href="images/H.png" />
         <item id="Title_image" fallback="Title_html" media-type="image/png" href="images/Title.png" />
-       <item id="nav" properties="nav" href="nav.xhtml" media-type="application/xhtml+xml" />
+        <item id="nav" properties="nav" href="nav.xhtml" media-type="application/xhtml+xml" />
         <item id="cover-a-apple-pie.jpg" href="images/cover-a-apple-pie.jpg" media-type="image/jpeg" properties="cover-image"/>
         <item id="cover.xhtml" href="cover.xhtml" media-type="application/xhtml+xml" properties="svg"/>
     </manifest>

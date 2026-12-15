@@ -10,8 +10,8 @@
         <dc:description>Original book by Kate Greenaway, 1846-1901; reproduced digitally at the US Library of Congress (http://hdl.loc.gov/loc.rbc/bit.11404), in public domain.</dc:description>
         <dc:language>en</dc:language>
         <dc:publisher>W3C</dc:publisher>
-        <dc:title>A Apple Pie — embedded images in SVG for roll</dc:title>
-        <meta property="dcterms:modified">2026-01-31T20:32:01Z</meta>
+        <dc:title>lay-roll-embedded-images-svg</dc:title>
+        <meta property="dcterms:modified">2026-12-11T20:32:01Z</meta>
         <meta property="rendition:layout">roll</meta>
         <dc:identifier id="pub-id">lay-roll-embedded-images-svg</dc:identifier>
         <meta property="dcterms:isReferencedBy">https://www.w3.org/TR/epub-rs/#confreq-rs-epub3-fxl</meta>
