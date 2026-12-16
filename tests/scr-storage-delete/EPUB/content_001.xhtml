@@ -16,7 +16,7 @@
           report.textContent = 'Persistent data is supported. If you can find a way to delete this data ({"scr_storage_delete_random_data_entry": "value"}) through the reading system\'s user interface, the test passes. Otherwise, it fails.';
         } else {
           localStorage.setItem('scr_storage_delete_random_data_entry', 'value');
-          report.textContent = 'If you have opened this EPUB for a second time, persistent data is not supported. Hence, this test passes.';
+          report.textContent = 'If you have opened this EPUB for a second time, persistent data is not supported. Hence, this test is not applicable ("n/a").';
         }
       }
 
