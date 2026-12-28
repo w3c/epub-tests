@@ -2,7 +2,7 @@
 
 Running tests mean loading each test as a separate EPUB Publication, and checking whether the reading systems fulfills the requirement of that specific test. Each test outlines the pass or fail criteria for the test. The results are collected in an implementation report file and uploaded to the test repository.
 
-To make the running of the tests easier, a [test catalogue file](https://w3c.github.io/epub-tests/opds/opds.json) is generated using the [OPDS](https://drafts.opds.io/opds-2.0.html) format. Several reading systems understand this catalogue format, and can upload the full test suite easily.
+To make the running of the tests easier, a [test catalogue file](https://w3c.github.io/epub-tests/opds/opds.json) is generated using the [OPDS](https://specs.opds.io/opds-2.0.html) format. Several reading systems understand this catalogue format, and can upload the full test suite easily.
 
 Alternatively, the test repository can be forked, and downloaded to the tester's machine. To make the testing step easier, there is a `generateEpubs.sh` script in the `tests` folder of repository that will generate an epub version of each test. To fork this repository, go to the "Fork" menu at the top of the [repository page](https://github.com/w3c/epub-tests/). To create a local copy of the files, download the ZIP file for this repository to your machine from the "Code" menu at the top of the repository page.
 
@@ -82,7 +82,7 @@ For each test, there are four possible values to give in the JSON:
 
 If you are not familiar with GitHub or creating PRs (pull requests), you are welcome to submit your test reports by [opening a Test Results Submission issue](https://github.com/w3c/epub-tests/issues/new/choose) on the repository and attaching the reports, or emailing the `.json` files to [group-pm-wg-chairs@w3.org](mailto:group-pm-wg-chairs@w3.org).
 
-If you have forked this repository, you can create a PR with the test results. All test results files should be added to the `results/` folder and follow the naming conventions outlined above. All test results files should be added to the `results/` folder and follow the naming conventions outlined in the [Implementation report files](#implementation-report-files) section of this document.
+If you have forked this repository, you can create a PR with the test results. All test results files should be added to the `results/` folder and follow the naming conventions outlined in the [Implementation report files](#implementation-report-files) section of this document.
 
 ## Generated test reports
 
@@ -108,13 +108,12 @@ Our objective is to test every normative statement (that is, every _must_, _shou
 
 Existing tests are described in the [generated test reports](#generated-test-reports).
 
-This page explains how to write new tests.
+This section explains how to write new tests.
 
 
 ## Prerequisites
 
-* Install [eCanCrusher](https://www.docdataflow.com/ecancrusher/) or another utility or local script that can turn an EPUB
-  folder into a compressed EPUB file.
+* Install [eCanCrusher](https://www.docdataflow.com/ecancrusher/) or another utility or local script that can turn an EPUB folder into a compressed EPUB file.
 
    * On macOS, a command in Terminal can zip EPUB. Go to the folder containing the files and enter the following (replace `book.epub` with the test name):
    `zip -X0 book.epub mimetype; zip -Xur9D book.epub META-INF EPUB -x ‘*.DS_Store’ `
@@ -139,7 +138,7 @@ This page explains how to write new tests.
 
   * [Thorium Reader](https://www.edrlab.org/software/thorium-reader/)
 
-  * [VitalSource Bookshelf](https://support.vitalsource.com/hc/en-us/sections/360002383594-Download-Bookshelf) ([instructions for sideloading](https://support.vitalsource.com/hc/en-us/search?utf8=✓&query=side+loading+epubs))
+  * [VitalSource Bookshelf](https://bookshelfsupport.vitalsource.com/hc/en-us/categories/32204360325399) ([instructions for sideloading](https://bookshelfsupport.vitalsource.com/hc/en-us/articles/32270995775255-Sideloading-EPUBs-with-Bookshelf))
 
 
 ## Step-by-step
@@ -170,14 +169,14 @@ This page explains how to write new tests.
 1. Describe the test by adding the [metadata](#metadata) documented below to the package document.
 
 1. Once your test is complete, drag the test's folder onto [eCanCrusher](https://www.docdataflow.com/ecancrusher/) to
-   compress it into an EPUB file, or create a compressed EPUB file by some other means. (Or use any other means to produce a valid EPUB file.)
+   compress it into an EPUB file.(eCanCrusher is a suggestion, you may use any tool that creates a valid compressed EPUB file.)
 
 1. Open the EPUB file in one or more reading systems to verify it behaves as expected. It is common for reading systems
    not to meet requirements, but if you cannot find *any* reading system that processes the test as expected, that may
    indicate an implementation mistake in the test. Fix as necessary.
 
-1. Run the EPUB through [EPUBCheck](https://www.w3.org/publishing/epubcheck/) to ensure you didn't make any silly mistakes.
-   Fix if you did. Your EPUBCheck version must be up to date; the program evolves with the specification…
+1. Run the EPUB through [EPUBCheck](https://www.w3.org/publishing/epubcheck/) to ensure that there are no errors in the file.
+   Fix as necessary. Your EPUBCheck version must be up to date; the program evolves with the specification.
 
     (Note that you can also run epubcheck with the `--mode exp` flag on the original, uncompressed, folder; this may make the process easier.)
 
@@ -233,16 +232,16 @@ might be named `pkg-dir-auto_explicit`.
 The package document for each test must contain the following metadata, which is used to
 [generate test reports](#generated-test-reports):
 
-* `dc:identifier`: A unique identifier for the test (unique across _all_ tests). This is typically the test’s directory name.
+* `dc:identifier` A unique identifier for the test (unique across _all_ tests). This is typically the test’s directory name.
   It is used as an anchor in the reports, so its format must be suitable as an HTML fragment identifier.
 
-* `dc:title`: The title of the test. In general, this value is _**identical**_ to the value of `dc:identifier`, except for those cases when the subject of the test is the treatment of the value of `dc:title` itself (e.g., testing the base direction set on the title).
+* `dc:title` The title of the test. In general, this value is _**identical**_ to the value of `dc:identifier`, except for those cases when the subject of the test is the treatment of the value of `dc:title` itself (e.g., testing the base direction set on the title).
 
 * `dc:creator` (may be repeated): Creator(s) of the tests.
 
-* `dc:description`: A short description of the test for the generated test report. Note that only the _first_ description item is used by the test reporting mechanism; additional items may be used for further information.
+* `dc:description` A short description of the test for the generated test report. Note that only the _first_ description item is used by the test reporting mechanism; additional items may be used for further information.
 
-* `dc:coverage`: Which section of the report the test should be listed in. The report has a separate table for each section
+* `dc:coverage` Which section of the report the test should be listed in. The report has a separate table for each section
    to make it more readable. The current list of sections is listed in a
    [JSON configuration file](https://github.com/w3c/epub-tests/blob/main/generate/config.json);
    if you add a new coverage
@@ -304,7 +303,7 @@ In this example, only the relevant metadata items are shown (a test may have add
 
 ## Change tests for deprecated feature
 
-In the course of the EPUB 3.x evolution some feature may become deprecated (e.g., `rendition:orientation` that got deprecated for EPUB 3.4). Older tests for these features shouldn't be removed from the script; instead, they are marked as "deprecated" in the package metadata. More specifically, the `<meta property="belongs-to-collection">…</meta>` must be added/modified: the relevant test should be added to a separate, special collection called "deprecated". These test are then treated like, e.g., `may` tests: they are pushed to the end of the tables, marked as `depr.` instead of `must`, `should`, or `may`, and they are removed from the final list if the user switches off the non `must` tests. Furthermore, an additional remark is added to the description of the test. Here is the relevant portion of the OPF file for a deprecated test:
+In the course of the EPUB 3.x evolution some feature may become deprecated (e.g., `rendition:orientation` that was deprecated for EPUB 3.4). Older tests for these features shouldn't be removed from the script; instead, they are marked as "deprecated" in the package metadata. More specifically, the `<meta property="belongs-to-collection">…</meta>` must be added/modified: the relevant test should be added to a separate, special collection called "deprecated". These test are then treated like, e.g., `may` tests: they are pushed to the end of the tables, marked as `depr.` instead of `must`, `should`, or `may`, and they are removed from the final list if the user switches off the non `must` tests. Furthermore, an additional remark is added to the description of the test. Here is the relevant portion of the OPF file for a deprecated test:
 
 ```xml
 <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
