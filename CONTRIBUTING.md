@@ -237,7 +237,7 @@ The package document for each test must contain the following metadata, which is
 
 * `dc:title` The title of the test. In general, this value is _**identical**_ to the value of `dc:identifier`, except for those cases when the subject of the test is the treatment of the value of `dc:title` itself (e.g., testing the base direction set on the title).
 
-* `dc:creator` (may be repeated): Creator(s) of the tests.
+* `dc:creator` (may be repeated) Creator(s) of the tests.
 
 * `dc:description` A short description of the test for the generated test report. Note that only the _first_ description item is used by the test reporting mechanism; additional items may be used for further information.
 
