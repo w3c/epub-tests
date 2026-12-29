@@ -169,7 +169,7 @@ This section explains how to write new tests.
 1. Describe the test by adding the [metadata](#metadata) documented below to the package document.
 
 1. Once your test is complete, drag the test's folder onto [eCanCrusher](https://www.docdataflow.com/ecancrusher/) to
-   compress it into an EPUB file.(eCanCrusher is a suggestion, you may use any tool that creates a valid compressed EPUB file.)
+   compress it into an EPUB file. (eCanCrusher is a suggestion, you may use any tool that creates a valid compressed EPUB file.)
 
 1. Open the EPUB file in one or more reading systems to verify it behaves as expected. It is common for reading systems
    not to meet requirements, but if you cannot find *any* reading system that processes the test as expected, that may
