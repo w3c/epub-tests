@@ -12,15 +12,15 @@ Note that the current setup is based on release 3.4 of the EPUB 3 specification
 
 ## How to run tests for EPUB
 
-Running tests mean loading each test as a separate EPUB Publication, and checking whether the reading systems fulfills the requirement of that specific test. Each test outlines the pass or fail criteria for the test. The results are collected in an implementation report file and uploaded to the test repository.
+Running tests means loading each test as a separate EPUB Publication, and checking whether the reading systems fulfills the requirement of that specific test. Each test outlines the pass or fail criteria for the test. The results are collected in an implementation report file and uploaded to the test repository.
 
-To make the running of the tests easier, a [test catalogue file](https://w3c.github.io/epub-tests/opds/opds.json) is generated using the [OPDS](https://drafts.opds.io/opds-2.0.html) format. Several reading systems understand this catalogue format, and can upload the full test suite easily.
+To make the running of the tests easier, a [test catalogue file](https://w3c.github.io/epub-tests/opds/opds.json) is generated using the [OPDS](https://specs.opds.io/opds-2.0.html) format. Several reading systems understand this catalogue format, and can upload the full test suite easily.
 
 Alternatively, the test repository can be forked, and downloaded to the tester's machine. To make the testing step easier, there is a `generateEpubs.sh` script in the `tests` folder of repository that will generate an epub version of each test. To fork this repository, go to the "Fork" menu at the top of this screen. To create a local copy of the files, download the ZIP file for this repository from the "Code" menu at the top of this page.
 
 ### Generating the tests
 
-All of the test files are located in the `tests/` folder. Using Terminal/your preferred command line tool, go to your local version of the repository, or the ZIP file location, and open that folder:
+All test files are located in the `tests/` folder, either in your local copy of the repository or in the extracted ZIP archive. Open your command-line tool, navigate to that folder, and run the following commands:
 
 `cd [FOLDER]/epub-tests/tests/`
 
